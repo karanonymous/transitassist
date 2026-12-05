@@ -78,7 +78,7 @@ curl.exe -X POST http://localhost:8080/api/stop-requests -H "Content-Type: appli
 ```
 (Use a `stopId` and `busCode` that currently appear in `/api/buses` `upcomingStops`; a bus cannot be asked to stop at a stop it already passed.)
 
-## Limitations (say these honestly)
+## Limitations
 - Buses move in straight lines between stops, back and forth at a constant ~21.6 km/h; no roads, traffic or dwell time.
 - ETAs and crowding are formulas, not predictions. Nothing is learned from real data.
 - Polling every 2 s re-reads route data from MySQL each time; a real system would cache and use push updates.
